@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Student | Student Result Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header class="site-header">
+      <img src="logo.jpeg" alt="College Logo" class="logo" />
+      <h1>De Paul Institute of Science and Technology</h1>
+    </header>
+
+    <div class="main-body">
+
+      <main class="page-content">
+        <a href="admin-panel.html"><button class="btn">BACK</button></a>
+        <h2>Add Student</h2>
+
+        <input type="text" id="idInput" placeholder="Student ID" /><br />
+        <input type="text" id="nameInput" placeholder="Full Name" /><br />
+        <input type="number" id="mark1" placeholder="Subject 1 Marks" /><br />
+        <input type="number" id="mark2" placeholder="Subject 2 Marks" /><br />
+        <input type="number" id="mark3" placeholder="Subject 3 Marks" /><br />
+        <input type="number" id="mark4" placeholder="Subject 4 Marks" /><br />
+        <input type="number" id="mark5" placeholder="Subject 5 Marks" /><br />
+
+        <button class="btn" id="addBtn">Add Student</button>
+
+        <div id="messageArea" style="margin-top:15px;"></div>
+      </main>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="student-dashboard.html">Student Dashboard</a></li>
+          <li><a href="admin-login.html" class="active">Admin Dashboard</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <footer class="site-footer">
+      <p>Student Result Management System &mdash; Web Technology</p>
+    </footer>
+
+  </div>
+
+  <script src="js/shared-data.js"></script>
+  <script src="js/add-student.js"></script>
+</body>
+</html>
+
